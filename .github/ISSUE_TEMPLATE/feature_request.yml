@@ -1,0 +1,21 @@
+name: Idea or feature request
+description: Something the app could do, or do better.
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you are trying to do
+      description: The task or problem, in your own words. What gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+      description: How you picture it working. Screenshots or examples from other tools are welcome.
+  - type: markdown
+    attributes:
+      value: |
+        Some things are out of scope on purpose: anything that sends usage data, uses the Epic sign-in for anything but engines, handles your password,
+        or deletes without asking.

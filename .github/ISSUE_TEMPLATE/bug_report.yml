@@ -1,0 +1,53 @@
+name: Bug report
+description: Something in Loadout Launcher does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The app never sends anything itself, so what you write here is all anyone sees.
+        Please remove anything you would rather not share (folder names, item names) from logs before pasting them.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in Settings > Updates.
+      placeholder: "2.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How it is installed
+      options:
+        - Setup program
+        - Portable zip
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open Library
+        2. ...
+  - type: textarea
+    id: log
+    attributes:
+      label: Error log
+      description: Settings > Error log > Copy, then paste the relevant part.
+      render: text
