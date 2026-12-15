@@ -54,8 +54,8 @@ not in the app.
 
 Agent access (Settings > Agent access) is off until you turn it on. It adds no host to the list above and sends nothing
 anywhere by itself: `loadout.exe` and its MCP server answer a program on this PC that you started, over that program's
-own input and output, and reach the open app over a connection that only your Windows account can use. No network port
-is opened.
+own input and output, and reach the open app over a connection that only your Windows account can use and on which the
+app answers only its own `loadout.exe`. No network port is opened.
 
 What you should know is where the answers go next. An AI agent passes what it reads to the AI service it runs on, so
 with the first switch on, the names and folders of your engines and projects, the titles, tags, notes and file names in
@@ -66,7 +66,9 @@ reads them.
 
 With the second switch on, an agent can also add a pack to a project, queue a Fab download, scan the library folder,
 open a project and launch an engine. A Fab download an agent asks for contacts the same hosts as one you start
-yourself. Each change is written to `Operations\agent-actions.jsonl` in the data folder, which stays on this PC.
+yourself. The app makes each change itself and writes it to `Operations\agent-actions.jsonl` in the data folder, with
+the name of the program that asked; the two switches are kept in `%LOCALAPPDATA%\Loadout Launcher\agent-access.json`.
+Both files stay on this PC.
 
 ## Errors and reports
 

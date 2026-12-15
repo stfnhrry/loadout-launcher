@@ -28,7 +28,7 @@ then **Run anyway**. To check that your download is the published file, compare 
 the same release:
 
 ```powershell
-Get-FileHash .\LoadoutLauncher-2.0.0-setup.exe -Algorithm SHA256
+Get-FileHash .\LoadoutLauncher-2.2.0-setup.exe -Algorithm SHA256
 ```
 
 ## Problems, ideas and translations
