@@ -75,7 +75,6 @@ Clearer wording throughout the app.
 - Settings > Appearance now offers Match Windows as the first choice for both the color theme and the language. The lines under switches that only said they were off have been removed.
 - When Windows doesn't allow Loadout Launcher to write to a folder, the message now says you don't have permission to change it.
 - The German, Spanish, French, Japanese, Korean, Brazilian Portuguese and Simplified Chinese translations have been updated to match the new text.
-- Release packaging now confirms that 7-Zip is bundled, whichever way 7-Zip is installed on the build machine.
 
 ## 2.0.0 (first public release)
 

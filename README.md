@@ -28,7 +28,7 @@ then **Run anyway**. To check that your download is the published file, compare 
 the same release:
 
 ```powershell
-Get-FileHash .\LoadoutLauncher-2.2.0-setup.exe -Algorithm SHA256
+Get-FileHash .\LoadoutLauncher-*-setup.exe -Algorithm SHA256
 ```
 
 ## Problems, ideas and translations
@@ -43,3 +43,7 @@ A security problem should be reported privately: see [SECURITY.md](SECURITY.md).
 ## Source
 
 This repository holds the releases only. The source code is not public yet.
+
+## License
+
+Loadout Launcher is released under the [MIT License](LICENSE). The components it includes, and their licenses, are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
