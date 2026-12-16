@@ -2,6 +2,14 @@
 
 All notable changes to Loadout Launcher are listed here. Versions follow [Semantic Versioning](https://semver.org/); release tags are `v<version>`.
 
+## 2.2.1
+
+A small fix release for the download queue.
+
+### Fab downloads
+- A Fab item waiting to download for one project is no longer dropped from the queue when you download and add it to another project. Different versions of an item can now be queued together as well.
+- Removing a download from the queue no longer offers to delete files that another queued download needs.
+
 ## 2.2.0
 
 A stability and security release. Agent access is more tightly controlled, Fab downloads now handle multiple engine versions and updated builds correctly, and a wide range of reliability issues has been resolved.
