@@ -21,7 +21,7 @@ Windows 10 (version 1809 or later) or Windows 11, 64-bit. Get the newest version
   `LoadoutLauncher.exe`.
 
 The app is in English, German, Spanish, French, Japanese, Korean, Brazilian Portuguese and Simplified Chinese. The README
-that comes with it explains every screen.
+that comes with it explains every screen. See the [changelog](CHANGELOG.md) for fixes in each release.
 
 The releases are not code-signed yet, so Windows SmartScreen may say "Windows protected your PC": choose **More info**,
 then **Run anyway**. To check that your download is the published file, compare its SHA-256 with `SHA256SUMS.txt` from
@@ -34,9 +34,9 @@ Get-FileHash .\LoadoutLauncher-*-setup.exe -Algorithm SHA256
 ## Problems, ideas and translations
 
 [Open an issue](https://github.com/stfnhrry/loadout-launcher/issues/new/choose). In the app, Settings > Help > **Report a
-problem…** writes a report with file paths taken out, which you read before pasting it here; the app never sends
-anything itself. The translations were made by machine, so corrections from people who speak a language are especially
-welcome.
+problem…** masks file paths, your Windows account name and your PC name in error details. Review the report and any
+notes you wrote before pasting it into an issue. The app never sends the report itself. The translations were made
+by machine, so corrections from people who speak a language are especially welcome.
 
 A security problem should be reported privately: see [SECURITY.md](SECURITY.md).
 

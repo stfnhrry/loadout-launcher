@@ -2,6 +2,30 @@
 
 All notable changes to Loadout Launcher are listed here. Versions follow [Semantic Versioning](https://semver.org/); release tags are `v<version>`.
 
+## 2.2.2
+
+This update protects project edits, improves recovery from interrupted updates and fixes settings that could be lost during startup.
+
+### Projects and assets
+- Removing a pack now checks files again after you confirm. It keeps files edited while the dialog was open and catches same-size edits made immediately after copying. If the app can't read the history of what it added, it leaves the history and project alone.
+- Pinning a project or changing its category works on the first try after a refresh. Saving a preference while projects are loading preserves existing settings.
+- A project with a missing or unreadable engine association no longer picks up the version of an unrelated engine.
+- Import from Vault cache leaves an existing folder named `<pack>.copying` alone. Numbered RAR volumes appear as one pack, and an unreadable archive gets a clearer error message.
+
+### Engines and plugins
+- A plugin update keeps the earlier rollback copy until the new version is in place. If a file is locked or the Recycle Bin can't take the previous copy as expected, the app restores the installed version and keeps the download for another try.
+- Engine updates keep the installation record and engine files together if an update fails. Uninstall refuses an engine folder that links to another location.
+- Installing a plugin from your library now runs in the background. The install dialog no longer promises an install when every engine is unavailable.
+
+### Downloads and privacy
+- An unfamiliar queue entry no longer hides the other downloads. Resume gives a more accurate speed and time estimate by excluding files already on disk.
+- Downloads reject conflicting file names and linked folders. Two Fab listings with similar names and IDs get separate download folders.
+- Temporary Epic service errors no longer clear a saved engine sign-in. The app keeps rejected refresh tokens out of the error log and checks that update links lead to this project's GitHub releases.
+- Problem reports also mask the PC name and short Windows account names in error details.
+
+### Agent commands
+- `list-engines` and `launch-engine` accept engine labels such as `UE 5.8` and `UE_5.8` as well as `5.8`.
+
 ## 2.2.1
 
 A small fix release for the download queue.

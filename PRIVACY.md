@@ -72,14 +72,16 @@ Both files stay on this PC.
 
 ## Errors and reports
 
-When the app runs into an error, it writes it to `ui-errors.log` in the data folder. Settings shows that log, and you can copy
-it to include in an issue report if you choose to. Nothing is ever sent automatically.
+The app writes errors to `ui-errors.log` in the data folder. If Epic rejects a saved engine sign-in, the log uses
+a local message so the rejected token stays out of it. The log can contain file paths and other personal details.
+Review it before sharing any part of it.
 
-If the app closes on an error, the next start tells you and shows a report: the app's version, your Windows version, the
-error, and whatever you write. File paths and your Windows account name are taken out of the error first. **Report a
-problem…** in Settings writes the same kind of report. The app does not send it: you copy or save it, and send it yourself
-if you want to. Where a build knows its GitHub repository, a button copies the report and opens that repository's issue
-page in your browser for you to paste it into.
+If the app closes on an error, the next start offers a report with the app version, Windows version, error details
+and any notes you add. **Report a problem…** in Settings creates the same kind of report. The app masks file paths,
+your Windows account name and your PC name in the error details. Your own notes appear exactly as you write them.
+
+You can review, copy or save the report. **Copy and open the issue page** copies it to your clipboard and opens
+GitHub in your browser. You decide what to paste and whether to submit it. The app sends nothing automatically.
 
 ## Components from Microsoft
 
