@@ -2,6 +2,14 @@
 
 All notable changes to Loadout Launcher are listed here. Versions follow [Semantic Versioning](https://semver.org/); release tags are `v<version>`.
 
+## 2.2.3
+
+This update fixes engine updates that were offered again after they were installed, and makes them much faster to prepare.
+
+### Engines and plugins
+- An engine update is no longer offered again after it's installed. This happened with Epic's latest build of Unreal Engine 5.9.0, which doesn't change the version file inside the engine.
+- Calculating an engine update's size, installing the update and starting a verify no longer pause for up to a minute while the app checks the engine's folders.
+
 ## 2.2.2
 
 This update protects project edits, improves recovery from interrupted updates and fixes settings that could be lost during startup.
